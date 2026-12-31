@@ -1,4 +1,5 @@
 **Developer Salary Prediction**
+
 Predicts developers' annual salaries (USD) from Stack Overflow Developer Survey data.
 
 **Features used**
